@@ -24,7 +24,7 @@ Welcome to the Breeze-Beta wiki!
 7. Normally you can tell if you select the wrong button if the number does not look right. 
 8. Change the value and test the cheat. Repeat if you don't get what you want. 
 
-## Changing / Add conditional key / key combo
+## Changing / Adding conditional key / key combo
 1. Some cheats has conditional key / key combo. The cheat only activates when you press the conditional key / key combo.  
 2. Breeze will display the key / key combo in front of cheat name. 
 3. Some times you may find that you didn't like the key / key combo that was chosen by the author.
