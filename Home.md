@@ -35,6 +35,18 @@ Welcome to the Breeze-Beta wiki!
 8. (The number of keys you can use in a key combo is defined in settings menu. Use "Combo keys =" button to cycle from 1 to 6.)
 9. Press the keys you want to use in the key combo one at a time. The keys you press until the count down reach 0 will be in the combo. You can press the same key more than once. 
 
+## Changing a moon jump into a hover
+1. There are many use for a hover in addition to a moon jump. 
+2. Activate "Paste/Duplicate Cheat" button. (If you have previously activated "Cut Cheat" button you need to activate "Clear clipboard" button first)
+3. Edit the cheat name.
+4. Edit the value to a smaller one (most moon jumps are f32). 
+5. Change the key combo.
+6. Check if the new value make the player rise or fall. Adjust the value until the character hovers. 
+7. Save the cheats. 
+ 
+
+
+
 
 
 
