@@ -33,7 +33,7 @@ Welcome to the Breeze-Beta wiki!
 6. Activate "Remove conditional key" button to achieve the stated purpose.
 7. Activate "Add conditional key" to add or modify the conditional key / key combo. 
 8. (The number of keys you can use in a key combo is defined in settings menu. Use "Combo keys =" button to cycle from 1 to 6.)
-9. Press the keys you want to use in the key combo one at a time. Press the keys you want in the combo one at a time. The keys you press until the count down reach 0 will be in the combo. You can press the same key more than once. 
+9. Press the keys you want to use in the key combo one at a time. The keys you press until the count down reach 0 will be in the combo. You can press the same key more than once. 
 
 
 
