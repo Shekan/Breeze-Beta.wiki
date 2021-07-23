@@ -1,5 +1,9 @@
 Welcome to the Breeze-Beta wiki!
 
+# Installing / Updating
+1. This app support in app updating. Use "Download" "Check for app update" and if there is update then "Install app update" is enabled use it to update the app. If you just want to reinstall the app use "Redownload" to enable the "Install app update". 
+2. You can manually install/update by downloading Breeze.zip and place the contents from this zip file on the root of your sd card, go ahead to overwrite existing file if present.
+
 # Navigating the UI 
 1. This app has two type of panels. Data panel and button panel. Buttons on button panel is use to activate actions and data panel present data and allow users to pick which data to be act on by the buttons. When there is two panel shown, data panel is on the left and button panel is on the right.
 2. When data panel is shown either lstick or dpad is used for choosing items on this panel. (Configurable in setting). Up and down move the cursor one step and left and right move the cursor 10 steps.  
