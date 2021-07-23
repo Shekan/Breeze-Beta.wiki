@@ -1,7 +1,7 @@
 Welcome to the Breeze-Beta wiki!
 
 # Installing / Updating
-1. This app support in app updating. Use "Download" "Check for app update" and if there is update then "Install app update" will be enabled, use it to update the app. If you just want to reinstall the app use "Redownload" to enable the "Install app update" button. 
+1. This app support in app updating. Use "Download" "Check for app update" and if there is an update available then "Install app update" will be enabled, use it to update the app. If you just want to reinstall the app use "Redownload" to enable the "Install app update" button. 
 2. You can manually install/update by downloading Breeze.zip and place the contents from this zip file on the root of your sd card, go ahead to overwrite existing file if present.
 
 # Launching the app
