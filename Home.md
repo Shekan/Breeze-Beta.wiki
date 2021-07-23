@@ -2,6 +2,11 @@ Welcome to the Breeze-Beta wiki!
 
 # Customising cheats for everyone
 1. Basic customization of cheats can be made without any knowledge of making cheats. You only need to read the follow instructions. 
+## Saving the change you made
+1. There are two buttons for this. 
+2. "Write Cheat to atm" will make the change to the file that atmosphere's cheatVM load cheats from. This option will change the cheat that you get from all other cheat management app.  
+3. "Write Cheat to file" will write the code to cheat directory only used by Breeze. This cheat will not be loaded until you launch Breeze and request for it by activating the "Load Cheats from file" button. 
+
 ## Change cheat name
 1. Don't like the name the author gave and prefer something else? You can easily change it to what ever you like.
 2. Activate "Edit Cheat" button. 
@@ -13,7 +18,25 @@ Welcome to the Breeze-Beta wiki!
 1. Most cheat change a value in the game. For example Gold, HP, EXP etc etc.
 2. Sometimes you just want a little help at some stage of the game and don't want to remove the challenge and fun of earning them yourself and the cheat is simply giving too much. 
 3. Sometimes the cheat is giving too little in quantity of what you want and you want much more.
-4. To edit the value activate "Edit Cheat"
+4. To edit the value activate "Edit Cheat" button.
 5. The value is change by code type 0, 3, 6. There is a button that you bring you to these code or you can navigate to the correct entry.
-6. The last six digit is the value. 
+6. The next thing is to guess the datatype. There is three buttons for you to use: "Edit u32" "Edit f32" "Edit f64". 
+7. Normally you can tell if you select the wrong button if the number does not look right. 
+8. Change the value and test the cheat. Repeat if you don't get what you want. 
+
+## Changing / Add conditional key / key combo
+1. Some cheats has conditional key / key combo. The cheat only activates when you press the conditional key / key combo.  
+2. Breeze will display the key / key combo in front of cheat name. 
+3. Some times you may find that you didn't like the key / key combo that was chosen by the author.
+4. Some times you don't want to have conditional key / key combo and prefer the cheat to be active all the time.
+5. Some times you want to have conditional key when the author didn't include one.
+6. Activate "Remove conditional key" button to achieve the stated purpose.
+7. Activate "Add conditional key" to add or modify the conditional key / key combo. 
+8. (The number of keys you can use in a key combo is defined in settings menu. Use "Combo keys =" button to cycle from 1 to 6.)
+9. Press the keys you want to use in the key combo one at a time. Press the keys you want in the combo one at a time. The keys you press until the count down reach 0 will be in the combo. You can press the same key more than once. 
+
+
+
+
+
 
