@@ -1,4 +1,12 @@
 Welcome to the Breeze-Beta wiki!
+
+# Navigating the UI 
+1. This app has two type of panels. Data panel and button panel. Buttons on button panel is use to activate actions and data panel present data and allow users to pick which data to be act on by the buttons. When there is two panel shown, data panel is on the left and button panel is on the right.
+2. When data panel is shown either lstick or dpad is used for choosing items on this panel. (Configurable in setting). Up and down move the cursor one step and left and right move the cursor 10 steps.  
+3. The unused lstick or dpad is used to navigate the button panel. Use this control to choose the buttons and press A to activate it. 
+4. Short cut keys may be assigned to the buttons. Pressing these also will activate the buttons.
+5. This app support full touch control. Use touch and scroll to select data and touch the button to activate the associated actions. 
+
 # Getting / loading cheats
 ## Cheat database
 1. Breeze will make use of a database of cheats and automatically load it for you when you launch Breeze if there isn't any cheat that is already loaded.
