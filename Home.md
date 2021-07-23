@@ -1,4 +1,14 @@
 Welcome to the Breeze-Beta wiki!
+# Getting / loading cheats
+## Cheat database
+1. Breeze will make use of a database of cheats and automatically load it for you when you launch Breeze if there isn't any cheat that is already loaded.
+2. To get the database you can use the in app download feature. Activate these buttons "Download" "Check for cheat database update" "Install Cheat database update". 
+3. Alternatively you can get it from https://github.com/tomvita/NXCheatCode/releases/latest. Put "titles.zip" in "sdmc:/switch/breeze/cheats".
+
+## Manual placement of cheat files
+1. "sdmc:/atmosphere/contents/<titleid>/cheats/<buildid>.txt". This is where cheatVM will automatically load from and the file will be use by every other apps. Will be already loaded for you when the game launch but you can use "Load Cheats from atm" to reload it (if you have put made changes to the file after you launch the game).  
+2. "sdmc:/switch/breeze/cheats/<titleid>/<buildid>.txt" or "sdmc:/switch/breeze/cheats/<title name>/<buildid>.txt" depending on "setting" "Use titleid =?". Use "Load Cheats from file" button to load it. 
+3. If the above two option is too hard, any file name you like as long as you can remember it and place it in "sdmc:/switch/breeze/cheats/<any filename>". Use "More" "any cheats from breeze/cheaats" and pick the file. 
 
 # Customising cheats for everyone
 1. Basic customization of cheats can be made without any knowledge of making cheats. You only need to read the follow instructions. 
