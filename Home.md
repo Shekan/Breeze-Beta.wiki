@@ -81,7 +81,7 @@ Welcome to the Breeze-Beta wiki!
 
 ## Format of cheatVM instruction
 1. An opcode is 8 hex digit. An instruction consists of one to four opcodes. The first opcode specify the action of the instruction and the following opcodes provide address or data for the action.
-2. Documentation 
+2. Please refer https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/features/cheats.md for more details.
 
 ## Disassembler and Assembler
 1. Use "Cheats" "Edit Cheat" "Toggle Disassembly" to look at the code with a disassembler I wrote to make the cheat code more readable. 
