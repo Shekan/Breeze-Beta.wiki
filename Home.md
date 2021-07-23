@@ -4,6 +4,12 @@ Welcome to the Breeze-Beta wiki!
 1. This app support in app updating. Use "Download" "Check for app update" and if there is update then "Install app update" is enabled use it to update the app. If you just want to reinstall the app use "Redownload" to enable the "Install app update". 
 2. You can manually install/update by downloading Breeze.zip and place the contents from this zip file on the root of your sd card, go ahead to overwrite existing file if present.
 
+# Launching the app
+1. This is a designed to run as an applet. It is not an overlay. Can only be launched via the home screen. 
+2. For faster access in addition to launching via the hbmenu a forwarder hooked to profile is available. To enable profile to launch Breeze enable it with "Setting" "Profile shortcut =" buttons. Once enabled press "Home" "up" "A" to launch Breeze from your game. To return to game press "Home" "Home".
+3. For reason not yet clear to me this does not work for some older version of atmosphere "Switch to HBM on Breeze directory" button can be use to enable profile to launch hbmenu made to focus on the breeze directory (so it is the only app for quicker launch). Once enabled press "Home" "up" "A" "A" to launch Breeze from game. To return to game press "Home" "Home". 
+ 
+
 # Navigating the UI 
 1. This app has two type of panels. Data panel and button panel. Buttons on button panel is use to activate actions and data panel present data and allow users to pick which data to be act on by the buttons. When there is two panel shown, data panel is on the left and button panel is on the right.
 2. When data panel is shown either lstick or dpad is used for choosing items on this panel. (Configurable in setting). Up and down move the cursor one step and left and right move the cursor 10 steps.  
@@ -27,7 +33,7 @@ Welcome to the Breeze-Beta wiki!
 2. You don't need to manually edit your favorite cheat file to get the new cheats. You can pick cheats and add it to existing cheat file with Breeze. 
 3. Use "More" "Choose individual cheats from breeze/cheats" pick the file, pick the cheats, use "Back" to pick another file or "Return to cheat menu" to return and remember to save your change.
 
-# Customising cheats for everyone
+# Customizing cheats for everyone
 1. Basic customization of cheats can be made without any knowledge of making cheats. You only need to read the follow instructions. 
 ## Saving the change you made
 1. There are two buttons for this. 
@@ -70,7 +76,19 @@ Welcome to the Breeze-Beta wiki!
 5. Change the key combo.
 6. Check if the new value make the player rise or fall. Adjust the value until the character hovers. 
 7. Save the cheats. 
- 
+
+# Customizing cheats for adventurous users
+
+## Format of cheatVM instruction
+1. An opcode is 8 hex digit. An instruction consists of one to four opcodes. The first opcode specify the action of the instruction and the following opcodes provide address or data for the action.
+2. Documentation 
+
+## Disassembler and Assembler
+1. Use "Cheats" "Edit Cheat" "Toggle Disassembly" to look at the code with a disassembler I wrote to make the cheat code more readable. 
+2. Use "Assemble" button to explore code change with the interactive assembler I wrote to make code change/composition easier. First line on left panel shows the code type. When the cursor is on this line "Increment" and "Decrement" button change the code type. 
+3. The lines below shows the fields that correspond to the code type selected and some fields also changes with the options selected by other field. Move the cursor to the line and use "Increment" and "Decrement" button to change the field. 
+
+
 
 
 
