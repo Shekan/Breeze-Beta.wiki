@@ -36,7 +36,7 @@ Welcome to the Breeze-Beta wiki!
 ## Combining cheats from different files
 1. If there is a file you want all the cheats then Load this file using one of the method described above. 
 2. Use "Picking individual cheats from file" described above to pick the cheats you want to add. 
-3. You can rearrange or delete the cheats before saving it.
+3. Proceed to "Customizing cheats for everyone" steps below. Remember to save your work. 
 
 # Customizing cheats for everyone
 1. Basic customization of cheats can be made without any knowledge of making cheats. You only need to read the follow instructions. 
