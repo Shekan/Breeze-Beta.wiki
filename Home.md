@@ -33,6 +33,11 @@ Welcome to the Breeze-Beta wiki!
 2. You don't need to manually edit your favorite cheat file to get the new cheats. You can pick cheats and add it to existing cheat file with Breeze. 
 3. Use "More" "Choose individual cheats from breeze/cheats" pick the file, pick the cheats, use "Back" to pick another file or "Return to cheat menu" to return and remember to save your change.
 
+## Combining cheats from different files
+1. If there is a file you want all the cheats then Load this file using one of the method described above. 
+2. Use "Picking individual cheats from file" described above to pick the cheats you want to add. 
+3. You can rearrange or delete the cheats before saving it.
+
 # Customizing cheats for everyone
 1. Basic customization of cheats can be made without any knowledge of making cheats. You only need to read the follow instructions. 
 ## Saving the change you made
