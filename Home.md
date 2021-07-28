@@ -26,9 +26,9 @@ Welcome to the Breeze-Beta wiki!
 ## Manual placement of cheat files
 1. "sdmc:/atmosphere/contents/(titleid)/cheats/(buildid).txt". This is where cheatVM will automatically load from and the file will be use by every other apps. Will be already loaded for you when the game launch but you can use "Load Cheats from atm" to reload it (if you have put or made changes to the file after you launch the game).  
 2. "sdmc:/switch/breeze/cheats/(titleid)/(buildid).txt" or "sdmc:/switch/breeze/cheats/<title name>/(buildid).txt" depending on "setting" "Use titleid =?". Use "Load Cheats from file" button to load it. 
-3. If the above two option is too hard, any file name you like as long as you can remember it and place it in "sdmc:/switch/breeze/cheats/(any filename)". Use "More" "any cheats from breeze/cheats" and pick the file
+3. If the above two option is too hard, any file name you like as long as you can remember it and place it in "sdmc:/switch/breeze/cheats/(any filename)". Use "More" "any cheats from breeze/cheats" and pick the file. See notes below about BID. No check on BID match will be made on this option.
 
-## Picking individual cheats from file
+## Picking individual cheats from file (Advance option, make sure you understand what is BID, you are responsible to check that BID match)
 1. You may already have a cheat file that you are using when you saw there are some nice new cheats available that you want to add to this file.
 2. You don't need to manually edit your favorite cheat file to get the new cheats. You can pick cheats and add it to existing cheat file with Breeze. 
 3. Use "More" "Choose individual cheats from breeze/cheats" pick the file, pick the cheats, use "Back" to pick another file or "Return to cheat menu" to return and remember to save your change.
@@ -37,6 +37,20 @@ Welcome to the Breeze-Beta wiki!
 1. If there is a file you want all the cheats then Load this file using one of the method described above. 
 2. Use "Picking individual cheats from file" described above to pick the cheats you want to add. 
 3. Proceed to "Customizing cheats for everyone" steps below. Remember to save your work. 
+
+## A note about code compatibility
+1. It is only possible for cheat code author to do their best to ensure compatibility to the exact same copy of the game that they develop the cheat code on. 
+2. To know if the game is the same copy there is what is call build id (BID). BID is a hash of the game code. Only when this match then we know the code is exactly the same.
+3. Only when BID is matching would cheatVM load the code for you when the game starts. 
+4. Sometime game has a different BID for different region due to some localization being done. These localization may or may not affect the compatibility of the cheat code. There is a fairly good chance that same game version with different BID has compatibility. 
+5. In rare occasions some cheat code even have compatibility when the change between versions are minor.
+6. To check the BID of the game installation you have when the game is running launch Breeze and use "Game information" button. 
+
+## Loading cheat code for a BID different from the copy installed on your Switch
+1. Firstly know that it is risky to use cheat code in the first place. Cheat code hack the game's memory space and can have unintended consequences.
+2. If you use code written for a different BID the risk is increased exponentially. 
+3. I highly recommend that you make a backup of your save and immediately press "HOME" and "X" to quit the game should some of the code don't work.
+4. If you can't find cheat codes that is written for the BID of the game installation you have and you are desperate enough to want to try your luck you can load any cheat file. See point 3 of ## Manual placement of cheat files. 
 
 # Customizing cheats for everyone
 1. Basic customization of cheats can be made without any knowledge of making cheats. You only need to read the follow instructions. 
