@@ -102,6 +102,21 @@ Welcome to the Breeze-Beta wiki!
 1. An opcode is 8 hex digit. An instruction consists of one to four opcodes. The first opcode specify the action of the instruction and the following opcodes provide address or data for the action.
 2. Please refer https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/features/cheats.md for more details.
 
+## What is a master code
+A master code is a code with the label that is inside {} instead of []
+Any cheat file can only have one.
+This will be always on.
+This will be executed first.
+What you do with it is entirely up to you.
+Put code that you want always executed and always executed first there.
+### Common use for master code
+#### Set up ASM code cave
+Some author likes to setup code cave in a master code. The code setup here may or may not be use by more than one cheat. Ideally this can be just done once per game session but current format don't support it.
+#### Set up register content that may be use by more than one cheat code
+Many pointer cheats may have pointer chain that start with a common section, this is one way to reduce cheat code size. 
+#### Enable ASM cheat to be turn off
+When a ASM cheat is turn off, cheatVM stop writing the ASM code to memory. This don't change what is already written. So there is the need to write the original code back to memory.
+
 ## Disassembler and Assembler
 1. Use "Cheats" "Edit Cheat" "Toggle Disassembly" to look at the code with a disassembler I wrote to make the cheat code more readable. 
 2. Use "Assemble" button to explore code change with the interactive assembler I wrote to make code change/composition easier. First line on left panel shows the code type. When the cursor is on this line "Increment" and "Decrement" button change the code type. 
