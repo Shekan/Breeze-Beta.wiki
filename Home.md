@@ -96,6 +96,19 @@ Welcome to the Breeze-Beta wiki!
 6. Check if the new value make the player rise or fall. Adjust the value until the character hovers. 
 7. Save the cheats. 
 
+# CheatVM operation
+CheatVM runs at a fixed frequency. Each time doing the follow:
+### Clears the cheat registers
+The 15 registers that are used by cheat code are set to zero
+### Assemble opcodes to be executed
+#### Take the master code
+Take the opcode with the master code label and add them one by one in order of appearance
+#### Check if the next section is to be added
+Go to the next label and if this label is mark to be on add the opcodes between this label and the next label one by one in order of appearance
+#### Repeat the last step until there is no more labels. 
+
+### Execute the opcodes assembled
+ 
 # Customizing cheats for adventurous users
 
 ## Format of cheatVM instruction
