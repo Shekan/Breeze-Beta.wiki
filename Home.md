@@ -132,7 +132,7 @@ Cheat code can make use of pointer chain that originate from main base address. 
 
 ### The When and How
 Cheat codes works at certain time and when certain action is taken. 
-For example some code works when you are in battle, some code works when you are hit, some code works when you buy, some code when you sell, some code seems to work all the time because you are not able to notice when it didn't. 
+For example some code works when you are in battle, some code works when you are hit, some code works when you buy, some code when you sell, some code seems to work all the time because you are not able to notice when it didn't. When pointer chain is not valid or when code that was hooked don't run the cheat code won't work.
 
 # Customizing cheats for adventurous users
 
