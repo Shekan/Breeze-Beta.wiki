@@ -106,8 +106,22 @@ Take the opcode with the master code label and add them one by one in order of a
 #### Check if the next section is to be added
 Go to the next label and if this label is mark to be on add the opcodes between this label and the next label one by one in order of appearance
 #### Repeat the last step until there is no more labels. 
-
 ### Execute the opcodes assembled
+## How cheat code works
+### The desired game behavior is modified by changing memory content at locations that game fetch data from 
+These memory addresses used by the game may not be the same in all stages of the game. Quite often they change on major transition(when you see the loading screen, your player died, you restart a stage etc). 
+### Memory hack works by using cheatVM to hack memory periodically
+The data used by the game will be updated by the game code. The cheat can work only if the content is being modified by the cheatVM between game code read and write. i.e. game write, cheatVM write, game read(what cheatVM wrote). The period between write by cheatVM needs to be shorter than the time between game write and game read to be 100% successful. 
+  
+### ASM hack works by hacking game code that write to memory
+CheatVM is used to modify game code. The modified game code is the one changing the game memory.
+Since game code is only loaded once, all ASM hack only need to be turn on once and it is permanent until the game is reloaded.
+A off code is needed to turn off an ASM hack
+
+### Some data hack only need to be successful some of the time and some need to be so all the time
+For example money, one time get 1M and you are rich for the rest of the game. 
+For example HP, miss once and you can die.
+Some hack that needs to be 100% successful can only be ASM hack due to short time between game write and read.
  
 # Customizing cheats for adventurous users
 
