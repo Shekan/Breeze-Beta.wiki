@@ -107,7 +107,8 @@ Take the opcode with the master code label and add them one by one in order of a
 Go to the next label and if this label is mark to be on add the opcodes between this label and the next label one by one in order of appearance
 #### Repeat the last step until there is no more labels. 
 ### Execute the opcodes assembled
-## How cheat code works
+
+# How cheat code works
 ### The desired game behavior is modified by changing memory content at locations that game fetch data from 
 These memory addresses used by the game may not be the same in all stages of the game. Quite often they change on major transition(when you see the loading screen, your player died, you restart a stage etc). 
 ### Memory hack works by using cheatVM to hack memory periodically
