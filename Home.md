@@ -109,21 +109,31 @@ Go to the next label and if this label is mark to be on add the opcodes between 
 ### Execute the opcodes assembled
 
 # How cheat code works
+
 ### The desired game behavior is modified by changing memory content at locations that game fetch data from 
 These memory addresses used by the game may not be the same in all stages of the game. Quite often they change on major transition(when you see the loading screen, your player died, you restart a stage etc). 
+
 ### Memory hack works by using cheatVM to hack memory periodically
 The data used by the game will be updated by the game code. The cheat can work only if the content is being modified by the cheatVM between game code read and write. i.e. game write, cheatVM write, game read(what cheatVM wrote). The period between write by cheatVM needs to be shorter than the time between game write and game read to be 100% successful. 
   
-### ASM hack works by hacking game code that write to memory
+### ASM hack works by hacking game code to write desired content to memory
 CheatVM is used to modify game code. The modified game code is the one changing the game memory.
 Since game code is only loaded once, all ASM hack only need to be turn on once and it is permanent until the game is reloaded.
-A off code is needed to turn off an ASM hack
+A off code is needed to turn off an ASM hack. The hack runs as often as the code that is hooked to run it. For example if the code hooked is written to update the life bar, when the life bar refresh the memory hacking take place. 
 
 ### Some data hack only need to be successful some of the time and some need to be so all the time
 For example money, one time get 1M and you are rich for the rest of the game. 
 For example HP, miss once and you can die.
 Some hack that needs to be 100% successful can only be ASM hack due to short time between game write and read.
  
+### Pointer chain
+A pointer is an address placed in memory. A pointer points to an address that together with an offset gives you either another pointer or the memory that you want to hack. A pointer chain is a list of offsets. It's like a treasure hunt, one clue leads to the next clue and the next clue ... until the last clue leads to the treasure. 
+Cheat code can make use of pointer chain that originate from main base address. The chain's validity is always time dependent. A good one is the one that is valid when you want the memory hacked. 
+
+### The When and How
+Cheat codes works at certain time and when certain action is taken. 
+For example some code works when you are in battle, some code works when you are hit, some code works when you buy, some code when you sell, some code seems to work all the time because you are not able to notice when it didn't. 
+
 # Customizing cheats for adventurous users
 
 ## Format of cheatVM instruction
