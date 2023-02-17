@@ -5,5 +5,5 @@ Build ID is a [hash](https://en.wikipedia.org/wiki/Hash_function) of the game co
 Cheat code makes hack to game and the ill it made may not be immediately apparent. All cheat code have the possibility to damage your game in a unrecoverable(other than to delete the same and restart the game from the beginning) way. Cheat code makers may not do that much of testing but thanks to channel of feedback(if they exist) there may be reasonable amount of quality assurance. Pick your cheats with that in mind. 
 
 ## Why it's not a good idea to rename cheat code file to match your game's BID
-This will fool the CheatVM into executing code that wasn't intended for your game. This is like changing the label of medicine, just as senseless and full of malice. 
+This will fool the CheatVM into executing code that wasn't intended for your game. This is like changing the label of medicine, it is just as senseless or full of malice. 
 
