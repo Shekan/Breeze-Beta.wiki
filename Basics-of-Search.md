@@ -9,6 +9,15 @@ f32 is single precision floating point, f64 is double precision floating point.
 The most commonly used types are u32, f32, f64. "=*" will perform a search for these two types that equal to the value you enter. Just enter the value and perform the search. Go play the game and see that the value changed then come back and repeat the search. Do this for some iteration until the number of candidates is small enough. 
 ## Test the candidates to see which one is the right one
 You modify the value and see if you get the desired effect. 
+![2023022812511400-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/221757376-0a924d43-199d-4426-b98c-a34534a08e99.jpg)
+### Edit, ToggleFreeze
+If the list is small just do it individually
+### Freeze100, Unfreeze100, Set1000
+If the list is fairly large you may want to try this to know if the list even has the right target to avoid wasting time. Bear in mind that change many targets at once also increase the risk of crashing the game.
+### Inc1000
+Increment the value so it becomes easy for you to identify the right one
+### Restore1000
+Remember to restore the value and this can save you from a crash some of the time
 ### Display value is same as effective value
 Change the value and see the update on screen, found the one, job done
 ### Display value is not same as effective value
