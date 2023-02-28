@@ -30,10 +30,9 @@ Only support 1.4 and above. You need gen2 fork to use any gen2 features.
 This will limit search to main so if you already know what you want to find is in main this will make the search faster
 ## Install dmnt fork
 My fork make some code type extension. https://github.com/tomvita/Breeze-Beta/blob/master/cheats.md
-
-
-
-
+## VisibleOnly
+1 is default. Only buttons that are visible can be activated with the corresponding short cut. 0 will allow short cut keys to be used when the button is not visible. This setting is found in Search Manager but it is global and affects all menu 
+![2023022811155200-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/221744916-8fb2ba6c-9721-4f7f-8a28-055ec04d7567.jpg)
 
 
 
