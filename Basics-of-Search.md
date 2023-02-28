@@ -13,7 +13,7 @@ You modify the value and see if you get the desired effect.
 ### Edit, ToggleFreeze
 If the list is small just do it individually
 ### Freeze100, Unfreeze100, Set1000
-If the list is fairly large you may want to try this to know if the list even has the right target to avoid wasting time. Bear in mind that change many targets at once also increase the risk of crashing the game. The action is only from the cursor down and does not affect items above the cursor. You can move the cursor to select any range that is smaller than the number of candidates the button will act on. For example Freeze100 from index 1 then Unfreeze100 for index 4 will means only index 1,2,3 are frozen
+If the list is fairly large you may want to try this to know if the list even has the right target to avoid wasting time. Bear in mind that change many targets at once also increase the risk of crashing the game. The action is only from the cursor down and does not affect items above the cursor. You can move the cursor to select any range that is smaller than the number of candidates the button will act on. For example Freeze100 from index 1 then Unfreeze100 form index 4 will means only index 1,2,3 are frozen. Same apply for Inc1000 and Revert1000
 ### Inc1000
 Increment the value so it becomes easy for you to identify the right one
 ### Revert1000
