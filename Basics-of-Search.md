@@ -16,7 +16,21 @@ Sometimes the display value and the effective value are not the same. The effect
 ## Didn't find any good candidate?
 Try a different datatype and repeat the search. Usually u16 is the next one, then u8
 ## Still didn't find any good candidate?
-Try unknown search
+Try unknown value search
+## Unknown value search
+When you can't see a number on screen you need to either do a range search or do a full dump as a first search. Then you need to make a guess of the datatype and follow up with Change from previous value search.
+## Change from previous value search
+### ++
+The value has increased from previous value on file
+### --
+The value has decreased from previous value on file
+### same
+The value is same as previous value on file
+### sameB
+Search the address on file but use the value stored in file mark with a B. This is useful when you can be sure the value is the same. For example you can expect full bar of health to be the same value.
+### diff
+The value is different from the previous value on file.
+
 
 
 
