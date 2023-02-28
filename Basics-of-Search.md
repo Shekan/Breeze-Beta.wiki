@@ -22,8 +22,12 @@ When you can't see a number on screen you need to either do a range search or do
 ## Change from previous value search
 ### ++
 The value has increased from previous value on file
+### ++Val
+The value has increased from previous value on file by val. (sometimes the game will let you know this number)
 ### --
 The value has decreased from previous value on file
+### --Val
+The value has decreased from previous value on file by val. (sometimes the game will let you know this number)
 ### same
 The value is same as previous value on file
 ### sameB
