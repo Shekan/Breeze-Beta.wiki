@@ -29,7 +29,7 @@ Only support 1.4 and above. You need gen2 fork to use any gen2 features.
 ### Search Main only =
 This will limit search to main so if you already know what you want to find is in main this will make the search faster
 ### Install dmnt fork
-My fork make some code type extension.
+My fork make some code type extension. https://github.com/tomvita/Breeze-Beta/blob/master/cheats.md
 
 
 
