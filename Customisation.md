@@ -22,6 +22,9 @@ Default 1. Set this to 0 to use title name, there are some games that has title 
 Set this to 0 to see the screen of the game
 ## Install gen2 fork
 Only support 1.4 and above. You need gen2 fork to use any gen2 features.
+You also need these two lines in atmosphere/config/system_settings.ini 
+[atmosphere]
+enable_standalone_gdbstub = u8!0x1
 ## Use Dpad for Left panel item select =
 0 use left stick
 ## Search Code Segment =
