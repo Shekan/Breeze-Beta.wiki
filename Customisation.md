@@ -21,7 +21,7 @@ Default 1. Set this to 0 to use title name, there are some games that has title 
 ## Use starfield as background =
 Set this to 0 to see the screen of the game
 ## Install gen2 fork
-Only support 1.4 and above. You need gen2 fork to use any gen2 features.
+Only support 1.4 and above. You need gen2 fork to use any gen2 features of Breeze.
 
 As per official atmosphere, you also need these two lines in atmosphere/config/system_settings.ini to enable gen2
 
