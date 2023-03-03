@@ -9,10 +9,15 @@ Pointers that originated from main data segment sometimes lead to a chain of poi
 Coming in a future update
 ## Register content of game code
 Game code is given the memory addresses of interest. By hooking game code and using the register content when the code execute we can have access to the memory address that we wish to acquire. 
-## Finding the code to hook
+# Hacking the game memory
+## CheatVM directly writing to game memory
+CheatVM is executed at a fix frequency. On every cycle that it execute desired memory writes are performed. 
+## CheatVM injecting ASM instruction that do the change 
+
+### Finding the code to hook
 To hook a game code is to hack the game code to branch off to a code cave (a series of unused bytes in a process's memory that has capacity for injecting custom instructions). 
-### Perform a watch on a memory address to find code that access it
-### Check the list of codes to find one that is suitable
+#### Perform a watch on a memory address to find code that access it
+#### Check the list of codes to find one that is suitable
 
 
 
