@@ -18,6 +18,9 @@ The act of hacking can only be performed when the hooked code has a chance to ex
 To hook a game code is to hack the game code to branch off to a code cave (a series of unused bytes in a process's memory that has capacity for injecting custom instructions). 
 #### Perform a watch on a memory address to find code that access it
 #### Check the list of codes to find one that is suitable
+### Writing the ASM code
+## Direct code replacement
+## Code cave
 
 
 
