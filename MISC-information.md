@@ -9,3 +9,11 @@ This will fool the CheatVM into executing code that wasn't intended for your gam
 
 ## What can be done when BID don't match
 A lot of fundamentals of a game don't change with updates. In fact most of the time only a very small percentage of the game code is changed. The way cheat code works is by using offsets and these offsets do change which of course will make cheat code invalid. To make the code work again the change in offset needs to be found and corrected. Most of the time pointer code only have the first offset changed. This can be easily corrected by trying every starting point in main.(This is performed by Breeze when you try to add a invalid pointer code to bookmark and the results are added to bookmark, you can then look at them to see if some of them are good. Even if search needs to be performed again looking into the code will give ideas how they were made in the first place and if the original is still available learning from the existing code will make creating them again very easy. 
+
+## How does multiplier cheat works and how to customize it
+Most of the time multiplier cheats are ASM code and generally it fall onto two types
+### mov Rd or fmov Rd ,#imm
+If the immediate value match the described multiplier, assume it is the multiplier, change it and profit
+### add Rd, Rn, Rm, lsl#
+Add can be modified into multiply when a left shift is performed but only with multiple that is power of 2
+lsl#2 means 2^2=4, lsl#3 means 2^3=8 etc
