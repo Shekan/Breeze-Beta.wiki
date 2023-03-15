@@ -17,3 +17,8 @@ If the immediate value match the described multiplier, assume it is the multipli
 ### add Rd, Rn, Rm, lsl#
 Add can be modified into multiply when a left shift is performed but only with multiple that is power of 2
 lsl#2 means 2^2=4, lsl#3 means 2^3=8 etc
+
+## Be careful if you use BL or the stack
+On ARM the CPU don't update SP and X30 automatically when a call it made, it is up to the code to do something with SP and X30, if a subroutine is not going to call another there is no need to update SP nor save X30 so it won't. 
+
+If your hook is inside this kind of subroutine it is inherently unsafe to just use the stack if you don't know how much of it this subroutine uses. If you do a BL to code cave you will be corrupting X30 and that means crashing the game.
