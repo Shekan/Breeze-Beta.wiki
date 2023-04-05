@@ -7,13 +7,17 @@ Use "ASM explorer" button
 ![2023040512284600-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229981179-67962c8c-1795-4199-946a-c1ff7df82a81.jpg)
 
 # Set a watch on an instruction
+![2023040512305700-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229981532-e4eca29d-9f37-4adb-9061-437efd20426d.jpg)
 
 # Attach Gen2
+![2023040512310700-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229981547-7af2e2fb-5e7b-4d5d-a9af-aaa1ba7dd0bc.jpg)
 
 # Execute Watch
+![2023040512311300-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229981569-395bb2a1-0c56-46ba-9c2d-dae51b0ce945.jpg)
 
 # Play the game
 
 # Detach Gen2
+![2023040512370300-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229982391-33b018a7-5b90-4ef3-b58b-c03f718c4190.jpg)
 
 # Observed the results
