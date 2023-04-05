@@ -20,4 +20,9 @@ Use "ASM explorer" button
 # Detach Gen2
 ![2023040512370300-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229982391-33b018a7-5b90-4ef3-b58b-c03f718c4190.jpg)
 
-# Observed the results
+# Examine the results
+Press select will bring you to memory explorer of the data so you can look at surrounding values 
+![2023040512463000-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229983519-324e6a6c-097b-4130-b784-35839b7819eb.jpg)
+You can go back to asm explorer with your cursor is at the address of the code
+![2023040512463700-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/229983835-d8a4f407-fd44-4ff6-953d-fe478fc6b479.jpg)
+
