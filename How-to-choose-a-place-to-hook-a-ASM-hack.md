@@ -15,4 +15,4 @@ Once you are happy that it is the code you want to hook you can proceed to write
 First make sure that the code only access the correct property that you want to hack. For example HP, then the memory needs to be only HP for your hero, friends and foe.
 * If you like you can make a code that hack all HP. Such code can be selectively activated by conditional key and sometime that is already perfect (game play dependent)
 
-If you can only find this kind of code you need to find a way to identify Friend or Foe and potentially make also a one hit kill for foes. 
+If you can only find this kind of code you need to [find a way to identify friend from foe](https://github.com/tomvita/Breeze-Beta/wiki/How-to-tell-friend-from-foe) and potentially make also a one hit kill for foes. 
