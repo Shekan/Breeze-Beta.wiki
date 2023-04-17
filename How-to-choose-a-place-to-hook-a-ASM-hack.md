@@ -1,0 +1,1 @@
+How to choose a place to hook a ASM hack
