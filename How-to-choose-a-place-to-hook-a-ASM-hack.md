@@ -12,3 +12,5 @@ Make sure you play the game enough. Check back and see that there is only one me
 Check the targets of this code to identify what they are. You can use the "Save as candidates" button then goto Search Manager menu and use "Show Candidates" button and play with those candidates with the tools available in Candidates menu.
 Once you are happy that it is the code you want to hook you can proceed to write the code to do the hack
 ## Some times the code access both Friends and Foe
+First make sure that the code only access the correct property that you want to hack. For example HP, then the memory needs to be only HP for your hero, friends and foe.
+If you like you can make a code that hack all HP. Such code can be selectively activated by conditional key and sometime that is already perfect (game play dependent)
