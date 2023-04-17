@@ -1,1 +1,1 @@
-How to choose a place to hook a ASM hack
+After you found a memory location you want to hack the next step is to hook a code that will lead you that change
