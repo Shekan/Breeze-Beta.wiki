@@ -1,4 +1,5 @@
 In the course of the search you may need to launch Breeze frequently. Making it easier is the goal of this step. 
+
 When you go home screen if you press up your cursor will be ready to launch profile when you press A
 
 ![2023042119372000-57B4628D2267231D57E0FC1078C0596D](https://user-images.githubusercontent.com/68505331/233627936-ec878748-9f73-4a76-a032-9f05aef448e9.jpg)
