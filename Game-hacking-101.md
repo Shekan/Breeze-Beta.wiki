@@ -1,6 +1,9 @@
-Editing game memory is hacking 101, to hack the memory you must first find the memory address, here I will show you the basic tools of Breeze to help you locate the memory address
+Editing game memory is hacking 101, to hack the memory you must first find the memory address, here I will show you the basic tools of Breeze to help you locate the memory address. First step is to decide on an item to search for. This item needs to be something that you can change in the course of playing the game and this item needs to stay there while you do the search. 
+
+One easy example is the Qty of an inventory item that you can consume. Say you have 10 apple, you launch Breeze and search for 10, you go back to the game and eat an apple, you come back to Breeze and search for 9, you go hack and eat another one, come back and search for 8, you do this change-search loop until you have just a small list of candidates then you hack it to see which one is the one that will give you lots of apple.
 
 # Setup Profile to launch Breeze (optional)
+In the course of the search you may need to launch Breeze frequently. Making it easier is the goal of this step. 
 When you go home screen if you press up your cursor will be ready to launch profile when you press A
 
 ![2023042119372000-57B4628D2267231D57E0FC1078C0596D](https://user-images.githubusercontent.com/68505331/233627936-ec878748-9f73-4a76-a032-9f05aef448e9.jpg)
