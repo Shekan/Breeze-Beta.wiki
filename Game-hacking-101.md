@@ -1,3 +1,5 @@
+Editing game memory is hacking 101, to hack the memory you must first find the memory address, here I will show you the basic tools of Breeze to help you locate the memory address
+
 # Setup Profile to launch Breeze (optional)
 When you go home screen if you press up your cursor will be ready to launch profile when you press A
 
