@@ -1,24 +1,3 @@
-Editing game memory is hacking 101, to hack the memory you must first find the memory address, here I will show you the some basic tools of Breeze to help you locate the easy to find memory addresses. First step is to decide on an item to search for. This item needs to be something that you can change in the course of playing the game and this item needs to [stay ](https://github.com/tomvita/Breeze-Beta/wiki/Basics-of-Search#mind-the-game-state)there while you do the search. 
-
-One easy example is the Qty of an inventory item that you can consume. Say you have 10 apple, you launch Breeze and search for 10, you go back to the game and eat an apple, you come back to Breeze and search for 9, you go hack and eat another one, come back and search for 8, you do this change-search loop until you have just a small list of candidates then you hack it to see which one is the one that will give you lots of apple.
-
-# Setup Profile to launch Breeze (optional)
-In the course of the search you may need to launch Breeze frequently. Making it easier is the goal of this step. 
-When you go home screen if you press up your cursor will be ready to launch profile when you press A
-
-![2023042119372000-57B4628D2267231D57E0FC1078C0596D](https://user-images.githubusercontent.com/68505331/233627936-ec878748-9f73-4a76-a032-9f05aef448e9.jpg)
-
-If you like you can take over profile and have Breeze instead when you press A
-
-Goto "Settings" then press Y to toggle this option.
-
-![2023042119473600-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/233628277-f84467e7-46d3-4df3-b78a-9216d560f020.jpg)
-![2023042119474600-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/233628298-c992a98f-d54b-4d99-ad00-d9878074fe91.jpg)
-
-After you did this, when you press A you will be launching the first app that hbmenu sees. Make it Breeze by "Staring" Breeze if it isn't the first one.
-![2023042120020100-DB1426D1DFD034027CECDE9C2DD914B8](https://user-images.githubusercontent.com/68505331/233631198-795d580b-369a-47d6-be55-19db27781d98.jpg)
-
-Now you can launch Breeze quickly by pressing "Home", "up", "A"
 # Go to Search manager
 ![2023042119425200-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/233632092-97f1726e-d434-4537-85a6-984dbba48aae.jpg)
 
