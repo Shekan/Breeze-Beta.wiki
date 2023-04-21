@@ -15,5 +15,7 @@ After you did this, when you press A you will be launching the first app that hb
 
 Now you can launch Breeze quickly by pressing "Home", "up", "A"
 # Go to Search manager
+![2023042119425200-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/233632092-97f1726e-d434-4537-85a6-984dbba48aae.jpg)
+
 
 
