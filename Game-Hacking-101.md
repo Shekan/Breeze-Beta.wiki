@@ -19,5 +19,31 @@ Now you can launch Breeze quickly by pressing "Home", "up", "A"
 
 ![2023042120424500-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/233640192-efd1ac56-f767-473a-af8a-e7afa4d00aae.jpg)
 
+On the left panel you see the results of search. Place the cursor on the results that you want to use for continue search.
+## The status line
+You can see the number of candidates found by the search, "548,802" means this many candidates was found. This group of candidates is the result of a primary search for u32 ==* 85
+## "Show candidates"
+Let you see what was found by the search that produce this record. 
+## "ExpandMenu"
+To see all the buttons
+## "VisibleOnly=1" 
+Means only shortcut for buttons that are visible can be used, you may want to set it to 0 when you are familiar with the button short cuts.
+## "Auto Start=1"
+1 means you will not be ask for a name to record the search result. Number starting from 1 will be auto assigned for you.0 means you will be asked to name it.
+## "AutoCotinue=1"
+1 means you will not be ask for a name to record the secondary search ("Continue Search"). 0 means you will be asked to name it.
+## "Search Setup"
+Will take you to the menu to set up the search. You need to decide on the data type and what search mode you want to use
+## "Edit A" "Edit B" "Inc A" "Dec A" "Inc B" "Dec B"
+Let you set the value to be used for search condition
+## "EQ cycle"
+Is a quick way to setup the EQ search modes. "==" means equal to A. "==*" is a special search that uses the most commonly found datatypes (u32, f32, f64) and search all of them ( u32 == A, f32 == (float) A, f64 == (double) A
+## "Range type"
+Let you set up search range. "[A..B]" means anything that is between A and B. "[A,B]" means A followed by B, "[A,,B]" means A and B within the distance specified by "A,,B distance = ?" in the screen that is 10. Once the search found A it then look for B within this distance from where A was found.
+
+
+
+
+
 
 
