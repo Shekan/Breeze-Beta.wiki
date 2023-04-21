@@ -17,5 +17,7 @@ Now you can launch Breeze quickly by pressing "Home", "up", "A"
 # Go to Search manager
 ![2023042119425200-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/233632092-97f1726e-d434-4537-85a6-984dbba48aae.jpg)
 
+![2023042120424500-CCFA659F4857F96DDA29AFEDB2E166E6](https://user-images.githubusercontent.com/68505331/233640192-efd1ac56-f767-473a-af8a-e7afa4d00aae.jpg)
+
 
 
