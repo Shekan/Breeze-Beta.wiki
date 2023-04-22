@@ -33,6 +33,9 @@ Take a snap short of the whole memory content. This can be used by a secondary s
 ## "SAME cycle" "DIFF cycle" "MORE cycle" "LESS cycle"
 Quickly setup the exact value unknown search. For example you make a memory dump, play the game expect the value to have changed, you don't know what it might be but if you want to guess that the value has increased then you perform a ++ search (MORE), If you don't even want to guess that it has increased then you do a DIFF. If you are certain that the value didn't change then you do a SAME(don't do this on a memory dump as the result might be so many that it blows the file size limit for FAT32)
 
+## "Show Game Screen" "Show Captured Screen"
+The result file has the screen shot of when the search was performed and it is shown as the back ground. Use this button to toggle seeing the current screen or the previous screen 
+
 
 
 
