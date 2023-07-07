@@ -4,8 +4,18 @@ AOB method search for binary sequence of bytes to located the new position of th
 
 Breeze's tools for AOB are not polished enough for it's use to be intuitive. If you are ready to bear with that here is a write up on how to use it.
 
+![2023070709451800-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/8ec5d802-de68-43dd-ac83-f4f1d8aaa3a7)
+
 # "Make AOB"
 This method requires AOB pattern from the game code to be been recorded.
+Breeze's ASM creation tool will leave the original code above the branch to code cave. Make AOB will look for this pattern.
+The follow two screen illustrate this, if "Add ASM" is used to create the cheat there will be these lines that write to the same address, the first write the original code and the second the branch to code cave. 
+![2023070709511500-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/5ba30d6c-aba8-4571-93e2-7c793fa8403a)
+![2023070709535000-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/4d109ef9-3c18-4814-bec6-33f8f094debe)
+This works only for ASM code created with "Add ASM"
+To use this button on code that wasn't created this way all you have to do is to make a code that has this pattern.
+The only thing that is important is the code is writing to where start of the AOB pattern you want to capture.
+The button creates a file with code that writes the eight instructions of the original code at that address.
 
 # "Load AOB"
 This button loads the AOB pattern into advance search and start the search.
