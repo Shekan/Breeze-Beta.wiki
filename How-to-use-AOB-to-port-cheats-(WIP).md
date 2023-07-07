@@ -16,6 +16,11 @@ This works only for ASM code created with "Add ASM"
 To use this button on code that wasn't created this way all you have to do is to make a code that has this pattern.
 The only thing that is important is the code is writing to the start of the AOB pattern you want to capture.
 The button creates a file with code that writes the eight instructions of the original code at that address.
+When you press this button a file with aob appended to the title id would be created.
+![2023070710130000-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/b2445664-41fc-4a45-b3ec-0b1f9eeec68f)
+The list of cheats in this aob file is writing the first 8 instruction found in the game code
+![2023070710131300-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/6383deea-9ca3-4349-9781-ca7409e7e36a)
+
 
 # "Load AOB"
 This button loads the AOB pattern into advance search and start the search.
