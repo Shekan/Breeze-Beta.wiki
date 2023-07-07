@@ -28,3 +28,5 @@ This button loads the AOB pattern into advance search and start the search.
 In this case I apply it to the same game version so there is only one result, sometimes you are lucky and there is only one also with the new version and sometimes there are more than one and sometimes non and you may want to revise the advance search criteria.
 ![2023070710231300-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/032f96ef-5a95-4199-9e47-386fe94b7343)
 You can delete lines that may have higher chance of change, for example that bl #0xcd920 would only be unchanged if there isn't any code added between here and there that is 0xcd920 bytes away.
+![2023070710452400-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/54629042-d609-4689-a0c1-88c02b9db18e)
+![2023070710454500-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/39c0077f-3063-418d-a1b3-71a2c1b671b8)
