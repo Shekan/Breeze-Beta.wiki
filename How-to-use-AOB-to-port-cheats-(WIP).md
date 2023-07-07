@@ -30,3 +30,4 @@ In this case I apply it to the same game version so there is only one result, so
 You can delete lines that may have higher chance of change, for example that bl #0xcd920 would only be unchanged if there isn't any code added between here and there that is 0xcd920 bytes away.
 ![2023070710452400-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/54629042-d609-4689-a0c1-88c02b9db18e)
 ![2023070710454500-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/39c0077f-3063-418d-a1b3-71a2c1b671b8)
+Load AOB would automatically insert a gap for the search criteria. The more you delete the higher chance of having more than one result but some results(hopefully not too many) is better than no results. 
