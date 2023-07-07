@@ -14,7 +14,7 @@ The follow two screen illustrate this, if "Add ASM" is used to create the cheat 
 ![2023070709535000-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/4d109ef9-3c18-4814-bec6-33f8f094debe)
 This works only for ASM code created with "Add ASM"
 To use this button on code that wasn't created this way all you have to do is to make a code that has this pattern.
-The only thing that is important is the code is writing to where start of the AOB pattern you want to capture.
+The only thing that is important is the code is writing to the start of the AOB pattern you want to capture.
 The button creates a file with code that writes the eight instructions of the original code at that address.
 
 # "Load AOB"
