@@ -25,6 +25,6 @@ The list of cheats in this aob file is writing the first 8 instruction found in 
 # "Load AOB"
 This button loads the AOB pattern into advance search and start the search.
 ![2023070710230400-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/197885dc-275b-4b6a-b657-1f11847798db)
-In this case I apply it to the same game version so there is only one result, sometimes you are lucky and there is only one also with the new version and sometimes there are more than one and sometimes non and you may want to revise the advance search criteria, you can delete lines that may have higher chance of change
+In this case I apply it to the same game version so there is only one result, sometimes you are lucky and there is only one also with the new version and sometimes there are more than one and sometimes non and you may want to revise the advance search criteria, you can delete lines that may have higher chance of change, for example that bl #0xcd920 would only be unchanged if there isn't any code added between here and that 0xcd920 bytes away.
 ![2023070710231300-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/032f96ef-5a95-4199-9e47-386fe94b7343)
 
