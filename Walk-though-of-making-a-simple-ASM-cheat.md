@@ -55,6 +55,8 @@ You can edit with just Breeze or you can edit with some other text editor. The f
 * a:.word 10000 //This is where you put the value you want to load
 ![2023080111440500-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/8e1fd1c8-4972-4760-b460-170c82488fe7)
 Use the "Add ASM" button to assemble the code. 
-
+### Making off code
+All ASM cheats requires a off code to turn off. I kept the off code in the first line of the cheat which subsequently get override by the next code. The reason is so this button can be used to make the off cheat 
+![2023080108432500-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/4e2c373f-b78a-4af1-a4fb-1afab5f45b21)
 
 
