@@ -2,6 +2,6 @@
 ![2023080114312600-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/328ebef6-34f8-4d93-a13b-ed8a91bf6b23)
 ### Enable gen2 fork in your system_settings.ini
 you need these lines in the file /atmosphere/config/system_settings.ini 
-[atmosphere]
-enable_standalone_gdbstub = u8!0x1
-enable_htc = u8!0x0
+* [atmosphere]
+* enable_standalone_gdbstub = u8!0x1
+* enable_htc = u8!0x0
