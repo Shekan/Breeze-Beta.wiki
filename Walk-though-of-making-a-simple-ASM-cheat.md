@@ -52,5 +52,8 @@ A limitation of in place hack is a single ARM64 instruction is fairly limited in
 You can edit with just Breeze or you can edit with some other text editor. The file name is the label for the cheat (the file name is shown on the screen)
 ![2023080111440500-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/8e1fd1c8-4972-4760-b460-170c82488fe7)
 Use the "Add ASM" button to assemble the code. 
+1. ldr w8, a //This line load register w8 from the label a
+1. return: b code1+4 //This line returns from the code cave
+1. a:.word 10000 //This is where you put the value you want to load
 
 
