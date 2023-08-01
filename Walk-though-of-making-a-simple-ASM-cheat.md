@@ -41,5 +41,11 @@ The add instruction looks interesting
 ![2023080110080400-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/a510eb41-5546-47ed-be97-08adc8fba0d9)
 We speculate that w1 has the delta and a lsl#4 is making it 2^4 time bigger. 
 ### Test the code
-In this case we have made a good code. 
+Test the code by playing the game to verify that it is indeed changing the behavior of the game correctly. 
+### Other variation of code to hack the coins
+We can also hack the quantity directly, refer to the disassembly above, the game code read the value, add to it then write it back, we can do a hack of the read instruction to put any value that we want the coin to be
+![2023080111144900-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/2cdd5b87-0aad-4a40-9283-02aed3ecaccf)
+A limitation of in place hack is a single ARM64 instruction is fairly limited in what it can do, for example here the biggest number we can have is 0xFFFF. If we want a bigger number we need to have a code cave to have more instructions to make what we want happen
+### Making a cheat with code cave
+
 
