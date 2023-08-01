@@ -9,4 +9,4 @@ you need these lines in the file /atmosphere/config/system_settings.ini
 You can have my system_settings.ini. Bear in mind that then any customization done to that file by some others for you will be lost 
 ![2023080114345500-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/d748ff32-1a6d-4b9e-a648-8074e2eb0ffe)
 
-## Reboot Switch for change to take effect
+### Reboot Switch for change to take effect
