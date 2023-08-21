@@ -115,7 +115,7 @@ Go to the next label and if this label is mark to be on add the opcodes between 
 
 [] marks start of optional code, code that follows this until the next [] or end of file can be activated (included for execution) or not activated (not included for execution) 
 
-Only group of 8 hex digits separated by whitespace characters are allowed outside of {} or []
+Only group of 8 hex digits separated by optional whitespace characters are allowed outside of {} or []
 
 # How cheat code works
 
