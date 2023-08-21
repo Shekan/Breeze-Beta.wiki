@@ -108,6 +108,15 @@ Go to the next label and if this label is mark to be on add the opcodes between 
 #### Repeat the last step until there is no more labels. 
 ### Execute the opcodes assembled
 
+# Syntax of cheat code file
+{} or [] are use to create label. 
+
+{} marks start of master code, opcode that follows this until [] or end of file will always be included for execution. 
+
+[] marks start of optional code, code that follows this until the next [] or end of file can be activated (included for execution) or not activated (not included for execution) 
+
+Only group of 8 hex digits separated by whitespace characters are allowed outside of {} or []
+
 # How cheat code works
 
 ### The desired game behavior is modified by changing memory content at locations that game fetch data from 
