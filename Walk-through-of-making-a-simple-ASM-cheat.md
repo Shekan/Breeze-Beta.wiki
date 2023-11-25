@@ -1,7 +1,7 @@
 # Here is a walk through of making a simple ASM cheat using Breeze
 ### In this example we shall make a code to hack the coin count
 We be making a cheat for "Double Dragon Gaiden : Rise of the Dragons 1.0.1 TID: 010010401BC1A000 BID: 5D072C126CE0DBA1"
-![2023112522094300-CCFA659F4857F96DDA29AFEDB2E166E6](https://github.com/tomvita/Breeze-Beta/assets/68505331/14b70495-163b-494c-af52-c7d4e83f50f9)
+
 
 ![2023080109553800-A06A6DBA92551E79597A07751318AE20](https://github.com/tomvita/Breeze-Beta/assets/68505331/c37ab326-02bc-4bbf-9837-79bb81af6c34)
 ### Start searching for the value we see on screen
