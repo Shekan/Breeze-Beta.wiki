@@ -18,8 +18,14 @@ Welcome to the Breeze-Beta wiki!
 5. This app support full touch control. Use touch and scroll to select data and touch the button to activate the associated actions. 
 
 # Getting / loading cheats
+
+## Cheat Url
+1. Breeze will look through a list of url to find cheats if there are no cheats already loaded in a fixed order.
+2. When cheat is found or the list is exhausted the process stops. 
+3. If you goto download and ask it to fetch cheat each press of the button will go down the list of urls successively until one is found or the list is exhausted. It will continue from the last url with each press of the button. This way you can fetch a different cheat file if more than one exist.
+
 ## Cheat database
-1. Breeze will make use of a database of cheats and automatically load it for you when you launch Breeze if there isn't any cheat that is already loaded.
+1. Breeze will make use of a database of cheats and automatically load it for you when you launch Breeze if there isn't any cheat that is already loaded. You can also ask it to fetch cheat from the database which will overwrite the existing one with the one from the cheat database.
 2. To get the database you can use the in app download feature. Activate these buttons "Download" "Check for cheat database update" "Install Cheat database update". 
 3. Alternatively you can get it from https://github.com/tomvita/NXCheatCode/releases/latest. Put "titles.zip" in "sdmc:/switch/breeze/cheats".
 
