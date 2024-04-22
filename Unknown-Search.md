@@ -11,7 +11,7 @@ When you can't guess what format is the value you want to find this is the last 
 * Continue
 4. Repeat step 2 and 3
 # Some ways to converge the list of candidates faster
-1. Perform a sameB search if you are able to the the same value in game
+1. Perform a sameB search if you are able to get the same value in game
 * place the cursor on the file that has the same value
 * Select B
 * place the cursor on the file that has the candidate list you want to shorten
