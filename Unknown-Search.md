@@ -11,15 +11,15 @@ When you can't guess what format is the value you want to find this is the last 
 * Continue
 4. Repeat step 2 and 3
 # Some ways to converge the list of candidates faster
-1. Perform a sameB search if you are able to get the same value in game
+## Perform a sameB search if you are able to get the same value in game
 * place the cursor on the file that has the same value
 * Select B
 * place the cursor on the file that has the candidate list you want to shorten
 * SAMEB
-2. Perform same search
+## Perform same search
 * perform some game action so memory gets modified but make sure that your target don't change 
 * SAME
-3. Perform bit flip search ( do this when you suspect the game code simply flip some bits to hide the target from you )
+## Perform bit flip search ( do this when you suspect the game code simply flip some bits to hide the target from you )
 * Take note of the value in game ( this is A )
 * Play the game so the value change ( this is B )
 * Search Setup
