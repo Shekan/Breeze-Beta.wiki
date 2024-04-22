@@ -12,7 +12,7 @@ When you can't guess what format is the value you want to find this is the last 
 4. Repeat step 2 and 3
 # Some ways to converge the list of candidates faster
 ## Perform a sameB search if you are able to get the same value in game
-* place the cursor on the file that has the same value (You can see the value by looking at the screen shot, the first file produced with diff with a dump have the value of the dump, you need to do diff twice to get both the value of the dump and the current value)
+* place the cursor on the file that has the same value (You can see the value by looking at the screen shot if you set CapturedScreen=1, the first file produced with diff with a dump have the value of the dump, you need to do diff twice to get both the value of the dump and the current value)
 * Select B
 * place the cursor on the file that has the candidate list you want to shorten
 * SAMEB
