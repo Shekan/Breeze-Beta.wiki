@@ -9,6 +9,7 @@ When you can't guess what format is the value you want to find this is the last 
 * Search Setup
 * Diff
 * Continue
+* Continue (note that for latest version of Breeze you need to continue twice, the first time it makes a file with the dumped content and the second make a file with the current content, you can see the difference in screen shot if your target is visible )
 4. Repeat step 2 and 3
 # Some ways to converge the list of candidates faster
 ## Perform a sameB search if you are able to get the same value in game
