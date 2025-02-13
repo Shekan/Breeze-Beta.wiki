@@ -1,4 +1,4 @@
-Here is the only significantly different aspect (aside from Breeze offering many more features):
+Here is the significantly different aspect (aside from Breeze offering many more features):
 
 EdiZon uses a single file for all actions. Whether you dump to a file or perform a diff operation, the same file is overwritten each time, meaning previous data is lost.
 
